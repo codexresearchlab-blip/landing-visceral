@@ -140,12 +140,10 @@
     .end .cta { margin-top: 1.75rem; }
     .end .cta-note { color: #AEB6BF; }
 
-    .refs { padding: 2.5rem 0 1rem; font-size: .85rem; color: var(--mute); }
+    .refs { padding: 2.5rem 0 3rem; font-size: .85rem; color: var(--mute); }
     .refs h2 { font-size: .95rem; letter-spacing: 0; margin-bottom: .6rem; color: var(--ink-2); }
     .refs ol { list-style: decimal; padding-left: 1.2rem; }
     .refs li { padding: .15rem 0; }
-    .foot { padding: 1.5rem 0 6.5rem; font-size: .85rem; color: var(--mute); }
-    .foot p + p { margin-top: .6rem; }
 
     /* Botón fijo en el teléfono, cuando el de la portada ya no se ve. */
     .bar { position: fixed; inset: auto 0 0 0; z-index: 20; padding: .7rem 1.25rem calc(.7rem + env(safe-area-inset-bottom)); background: rgba(244, 245, 245, .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--line); transform: translateY(110%); transition: transform .2s ease; }
@@ -166,7 +164,6 @@
       .trials .t-fig { grid-row: span 3; }
       .rows:not(.is-kv) > div { grid-template-columns: 15rem 1fr; gap: 2rem; }
       .bar { display: none; }
-      .foot { padding-bottom: 3rem; }
       .top a { display: inline-block; }
     }
     @media (min-width: 900px) {
@@ -414,15 +411,6 @@
       </ol>
     </div>
   </div>
-
-  <footer class="foot">
-    <div class="wrap">
-      <p>Codex Research vende este compuesto como material de investigación. No es un medicamento y no
-      está destinado a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. Esta página resume
-      ensayos clínicos publicados y no es consejo médico.</p>
-      <p>© 2026 Codex Research · <a href="https://codexresearchlab.com/privacy/">Privacidad</a> · <a href="https://codexresearchlab.com/terms/">Términos</a></p>
-    </div>
-  </footer>
 
   <div class="bar" id="bar">
     <a class="cta js-go" data-cta="barra" href="https://codexresearchlab.com/es/product/tesamorelin-20mg/">Ver el compuesto</a>
