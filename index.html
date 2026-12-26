@@ -92,6 +92,11 @@
     .fat.is-night dl, .fat.is-night dl div { border-color: #2A333B; }
     .after { margin-top: 1.5rem; color: var(--ink-2); }
 
+    /* Casos: fotos de antes y después de clientes. */
+    .cases { display: grid; gap: 1rem; align-items: start; }
+    .case { border-radius: var(--r); overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+    .case img { width: 100%; height: auto; }
+
     /* Para quién sí y para quién no. */
 
     /* Ensayos: una fila por estudio, con la cifra delante. */
@@ -144,7 +149,7 @@
       body { font-size: 1.125rem; }
       section { padding: 5rem 0; }
       .cta { width: auto; display: inline-flex; padding-inline: 2rem; }
-      .fats { grid-template-columns: 1fr 1fr; }
+      .fats, .cases { grid-template-columns: 1fr 1fr; }
       .trials li { grid-template-columns: 13rem 1fr; column-gap: 2rem; align-items: start; }
       .trials .t-fig { grid-row: span 3; }
       .rows > div { grid-template-columns: 15rem 1fr; gap: 2rem; }
@@ -308,6 +313,33 @@
         <div><dt>Índice de masa corporal</dt><dd>Por sí solo no basta para valorar el riesgo. La cintura aporta información que el índice no da. <sup>5</sup></dd></div>
         <div><dt>Analítica y presión</dt><dd>Presión arterial, glucosa en ayunas, triglicéridos y colesterol HDL son los marcadores que se asocian con ella. <sup>3</sup></dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head narrow">
+        <h2>Antes y después</h2>
+        <p>Clientes de Codex Research. Los resultados varían de una persona a otra.</p>
+      </div>
+      <div class="cases">
+        <figure class="case">
+          <img src="assets/caso-1.webp" width="800" height="800" loading="lazy" alt="Antes y después de un cliente, de frente">
+        </figure>
+        <figure class="case">
+          <img src="assets/caso-2.webp" width="800" height="800" loading="lazy" alt="Antes y después de un cliente, de frente">
+        </figure>
+        <figure class="case">
+          <img src="assets/caso-3.webp" width="768" height="768" loading="lazy" alt="Antes y después de un cliente, de frente">
+        </figure>
+        <figure class="case">
+          <img src="assets/caso-4.webp" width="643" height="477" loading="lazy" alt="Antes y después de un cliente, de frente">
+        </figure>
+      </div>
+      <p class="after narrow">Fotos publicadas con permiso de cada cliente.</p>
+      <div class="cta-block">
+        <a class="cta js-go" data-cta="casos" href="https://codexresearchlab.com/es/product/tesamorelin-20mg/">Ver la solución</a>
+      </div>
     </div>
   </section>
 
