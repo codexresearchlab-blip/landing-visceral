@@ -92,6 +92,10 @@
     .fat.is-night dl, .fat.is-night dl div { border-color: #2A333B; }
     .after { margin-top: 1.5rem; color: var(--ink-2); }
 
+    /* «¿Te suena?»: lista de reconocimiento, una línea por frase. */
+    .sound { border-top: 1px solid var(--ink); }
+    .sound li { padding: .9rem 0; border-bottom: 1px solid var(--line); font-size: 1.08rem; font-weight: 500; line-height: 1.35; }
+
     /* Casos: fotos de antes y después de clientes. */
     .cases { display: grid; gap: 1rem; align-items: start; }
     .case { border-radius: var(--r); overflow: hidden; background: var(--card); border: 1px solid var(--line); }
@@ -206,6 +210,22 @@
       <div class="hero-img">
         <img src="assets/abdomen.webp" srcset="assets/abdomen-560.webp 560w, assets/abdomen.webp 900w" sizes="(min-width: 900px) 460px, 100vw" width="900" height="1025" alt="Abdomen de un hombre, prominente, con una mano apoyada" fetchpriority="high">
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head narrow">
+        <h2>¿Te suena?</h2>
+      </div>
+      <ul class="sound narrow">
+        <li>Entrenas de 3 a 5 veces por semana desde hace años</li>
+        <li>Comes bien y aun así la cintura no baja</li>
+        <li>Tienes brazos y piernas en forma, y el abdomen duro y prominente</li>
+        <li>Estás en TRT y la cintura sigue igual</li>
+        <li>Ya te mides: DEXA, cintura, analíticas</li>
+      </ul>
+      <p class="after narrow">Si es tu caso, puede que esa grasa no sea la que se pellizca.</p>
     </div>
   </section>
 
